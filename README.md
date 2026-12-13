@@ -1,12 +1,12 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0F2027,50:203A43,100:2C5364&height=220&section=header&text=Valdan%20Conceição%20França&fontSize=42&fontColor=ffffff&fontAlignY=38&desc=Técnico%20em%20Desenvolvimento%20de%20Sistemas%20·%20Telecomunicações%20e%20Eletrônica&descSize=16&descAlignY=58&animation=fadeIn" width="100%"/>
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0F2027,50:203A43,100:2C5364&height=220&section=header&text=Valdan%20Conceição%20França&fontSize=42&fontColor=ffffff&fontAlignY=38&desc=Desenvolvimento%20de%20Sistemas%20·%20Eletroeletrônica%20·%20Administração%20·%20Marketing&descSize=16&descAlignY=58&animation=fadeIn" width="100%"/>
 
 [![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&size=20&pause=900&color=2C9CDB&center=true&vCenter=true&width=720&lines=Hardware+%2B+Software%3A+do+circuito+ao+código;Diagnóstico+técnico%2C+radiocomunicação+e+sistemas;Entender%2C+testar%2C+resolver+e+documentar)](https://git.io/typing-svg)
 
 **Hardware + software:** diagnóstico técnico, radiocomunicação e desenvolvimento de sistemas que resolvem problemas reais.
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Conectar-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/valdan-da-concei%C3%A7%C3%A3o-de-fran%C3%A7a/)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Conectar-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/valdan-conceicao-franca/)
 [![Email](https://img.shields.io/badge/Email-Contato-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:valdandaconceicao@gmail.com)
 [![Localização](https://img.shields.io/badge/São_Paulo-SP-333?style=for-the-badge&logo=googlemaps&logoColor=white)](#)
 
@@ -17,7 +17,7 @@
 
 ## Sobre mim
 
-Profissional de tecnologia com base sólida em **eletrônica, telecomunicações e radiocomunicação** e formação em **Desenvolvimento de Sistemas**. Atuo com diagnóstico, manutenção e suporte técnico em equipamentos de comunicação, combinando experiência prática de bancada e campo com desenvolvimento de software.
+Profissional de tecnologia com base sólida em **eletrônica, telecomunicações e radiocomunicação**, formação em **Desenvolvimento de Sistemas, Administração e Marketing**. Atuo com diagnóstico, manutenção e suporte técnico em equipamentos de comunicação, combinando experiência prática de bancada e campo com desenvolvimento de software.
 
 Meu diferencial é enxergar o problema inteiro: do circuito e do sinal de RF até a aplicação, o banco de dados e a automação do processo. Trabalho com método, teste de hipóteses, documentação clara e foco em solução funcional.
 
@@ -25,6 +25,8 @@ Meu diferencial é enxergar o problema inteiro: do circuito e do sinal de RF at�
 
 - 🎓 **Técnico em Desenvolvimento de Sistemas** — ETEC Getúlio Vargas · Centro Paula Souza (EAD)
 - 🎓 **Técnico em Eletroeletrônica** — ETEC Guaracy Silveira · Centro Paula Souza (Presencial)
+- 🎓 **Tecnólogo em Marketing (CST)** — Centro Universitário Católico Ítalo Brasileiro
+- 🎓 **Técnico em Administração** — ETEC · Centro Paula Souza
 - 📈 Em evolução contínua para **Big Data e Inteligência Analítica** (tecnólogo), unindo dados, automação e IA aplicada
 
 ## Áreas de atuação
@@ -34,6 +36,7 @@ Meu diferencial é enxergar o problema inteiro: do circuito e do sinal de RF at�
 - 🖥️ Suporte técnico e Field Service
 - 💻 Desenvolvimento de sistemas web, desktop e mobile
 - 🤖 Automação de processos e integração de sistemas
+- 📊 Administração e marketing: processos, ERP, logística, análise de dados, e-commerce e SEO
 
 ## Tecnologias
 
@@ -112,7 +115,7 @@ Desenvolvimento web e mobile avançado, web services e integração com APIs, ba
 
 Aberto a oportunidades em **Desenvolvimento de Sistemas, Suporte Técnico, Telecomunicações, Eletrônica, Automação e Field Service**.
 
-- 💼 LinkedIn: [Valdan da Conceição de França](https://www.linkedin.com/in/valdan-da-concei%C3%A7%C3%A3o-de-fran%C3%A7a/)
+- 💼 LinkedIn: [Valdan da Conceição de França](https://www.linkedin.com/in/valdan-conceicao-franca/)
 - 📧 E-mail: valdandaconceicao@gmail.com
 - 📍 São Paulo, SP
 
