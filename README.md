@@ -27,7 +27,7 @@ Meu diferencial é enxergar o problema inteiro: do circuito e do sinal de RF at�
 - 🎓 **Técnico em Eletroeletrônica** — ETEC Guaracy Silveira · Centro Paula Souza (Presencial)
 - 🎓 **Tecnólogo em Marketing (CST)** — Centro Universitário Católico Ítalo Brasileiro
 - 🎓 **Técnico em Administração** — ETEC · Centro Paula Souza
-- 📈 Em evolução contínua para **Big Data e Inteligência Analítica** (tecnólogo), unindo dados, automação e IA aplicada
+- 🤖 Em evolução contínua em **Inteligência Artificial e Machine Learning**, unindo dados, automação e IA aplicada
 
 ## Áreas de atuação
 
