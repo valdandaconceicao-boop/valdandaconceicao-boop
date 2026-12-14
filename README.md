@@ -75,7 +75,7 @@ Aplicativo de gestão hoteleira em **C# e .NET MAUI**, construído ao longo de v
 | [Cadastro de Eventos](https://github.com/valdandaconceicao-boop/Agenda-15---Desenvolvimento-de-Sistemas-II---Cadastro-de-Eventos) | CRUD completo, organização de dados e telas | C# |
 | [Fichário de Compras (Android)](https://github.com/valdandaconceicao-boop/Fich-rio_Agenda-02_Desenvolvimento_de_Sistemas_03) | App mobile de registro de compras | C# · .NET MAUI |
 | [Calculadora de Desconto](https://github.com/valdandaconceicao-boop/CalculadoraDesconto.java) | Lógica, entrada de dados e formatação monetária pt-BR | Java |
-| [Site pessoal](https://github.com/valdandaconceicao-boop/Valdan-Conceicao) | Interface moderna, componentes e responsividade | TypeScript |
+| [Estudo de interface web para restaurante](https://github.com/valdandaconceicao-boop/Valdan-Conceicao) | Interface responsiva, componentes e organização de dados | React · TypeScript · Vite |
 
 > Fora do curso, desenvolvo projetos próprios de automação e produtividade, como ferramentas de extração e validação de dados, com o mesmo padrão: resolver um problema real, testar e documentar.
 
@@ -116,6 +116,7 @@ Desenvolvimento web e mobile avançado, web services e integração com APIs, ba
 Aberto a oportunidades em **Desenvolvimento de Sistemas, Suporte Técnico, Telecomunicações, Eletrônica, Automação e Field Service**.
 
 - 💼 LinkedIn: [Valdan da Conceição de França](https://www.linkedin.com/in/valdan-conceicao-franca/)
+- 🌐 Site pessoal: [valdandaconceicao-boop.github.io](https://valdandaconceicao-boop.github.io/)
 - 📧 E-mail: valdandaconceicao@gmail.com
 - 📍 São Paulo, SP
 
