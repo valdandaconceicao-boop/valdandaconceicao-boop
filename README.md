@@ -59,7 +59,7 @@ Meu diferencial é enxergar o problema inteiro: do circuito e do sinal de RF at�
 ## Projetos em destaque
 
 ### 🏆 C-Lembre — meu projeto mais audacioso
-Aplicativo Android de **lembretes de saúde**, criado para ajudar pessoas a não esquecerem medicamentos e compromissos de cuidado. É o meu projeto autoral mais ambicioso: pensado como produto real, com alarmes confiáveis, persistência local e experiência simples para quem mais precisa, incluindo idosos. Construído com **Kotlin, Jetpack Compose, Room e AlarmManager**, com suíte de testes automatizados validando o comportamento dos lembretes.
+Aplicativo Android de **lembretes de saúde** (remédios, vitaminas, água e hábitos), projeto pessoal criado por mim sozinho e **100% offline**: nada vai para servidor, fica tudo no telefone da pessoa. Alarmes precisos, backup criptografado com a senha do usuário e limpeza de registros após 90 dias com aviso prévio. Em breve na Google Play. É o meu projeto autoral mais ambicioso: pensado como produto real, com experiência simples para quem mais precisa, incluindo idosos. Construído com **Kotlin, Jetpack Compose, Room e AlarmManager**, com suíte de testes automatizados validando o comportamento dos lembretes.
 🎬 [Vídeo de demonstração do aplicativo](https://valdandaconceicao-boop.github.io/clembre.html)
 
 ### EducaPlay — Trabalho de Conclusão de Curso (TCC)
