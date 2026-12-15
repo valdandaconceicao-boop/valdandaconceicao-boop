@@ -60,6 +60,7 @@ Meu diferencial é enxergar o problema inteiro: do circuito e do sinal de RF at�
 
 ### 🏆 C-Lembre — meu projeto mais audacioso
 Aplicativo Android de **lembretes de saúde**, criado para ajudar pessoas a não esquecerem medicamentos e compromissos de cuidado. É o meu projeto autoral mais ambicioso: pensado como produto real, com alarmes confiáveis, persistência local e experiência simples para quem mais precisa, incluindo idosos. Construído com **Kotlin, Jetpack Compose, Room e AlarmManager**, com suíte de testes automatizados validando o comportamento dos lembretes.
+🎬 [Vídeo de demonstração do aplicativo](https://valdandaconceicao-boop.github.io/clembre.html)
 
 ### EducaPlay — Trabalho de Conclusão de Curso (TCC)
 Projeto final do curso, desenvolvido em equipe: plataforma educacional de matemática para crianças de 5 a 12 anos, com conta da família, PIN de acesso da criança, fases gamificadas e painel de progresso para o responsável. Exercitou o ciclo completo de um sistema: levantamento, modelagem, desenvolvimento e entrega.
@@ -67,7 +68,12 @@ Projeto final do curso, desenvolvido em equipe: plataforma educacional de matem�
 
 ### AppHotel
 Aplicativo de gestão hoteleira em **C# e .NET MAUI**, construído ao longo de várias agendas do curso: cadastro de hóspedes, telas de navegação, organização de dados e fluxo de reservas. Foi o projeto que me fez sair do exercício isolado e pensar como produto.
-[Ver repositório](https://github.com/valdandaconceicao-boop/AppHotel)
+🎬 [Vídeo de demonstração do aplicativo](https://valdandaconceicao-boop.github.io/apphotel.html)
+[Ver repositório](https://github.com/valdandaconceicao-boop/Agenda14_AppHotel)
+
+### Clipador ao Vivo
+Sistema próprio de **IA aplicada**: recebe o link de uma live ou vídeo longo, transcreve o áudio, detecta os momentos de maior impacto e gera cortes verticais prontos para publicar, com legendas karaokê e conferência de qualidade. Construído com **Python, transcrição automática e edição programática de vídeo**.
+🎬 [Vídeo de demonstração com material real](https://valdandaconceicao-boop.github.io/clipador.html)
 
 ### Outros projetos do curso
 
