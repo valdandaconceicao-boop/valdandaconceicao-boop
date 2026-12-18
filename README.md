@@ -23,8 +23,8 @@ Meu diferencial é enxergar o problema inteiro: do circuito e do sinal de RF at�
 
 ## Formação
 
-- 🎓 **Técnico em Desenvolvimento de Sistemas** — ETEC Getúlio Vargas · Centro Paula Souza (EAD Tec)
-- 🎓 **Técnico em Eletroeletrônica** — ETEC Guaracy Silveira · Centro Paula Souza (Presencial)
+- 🎓 **Técnico em Desenvolvimento de Sistemas** — ETEC Getúlio Vargas · Centro Paula Souza
+- 🎓 **Técnico em Eletroeletrônica** — ETEC Guaracy Silveira · Centro Paula Souza
 - 🎓 **Tecnólogo em Marketing (CST)** — Centro Universitário Católico Ítalo Brasileiro
 - 🎓 **Técnico em Administração** — ETEC · Centro Paula Souza
 - 🤖 Em evolução contínua em **Inteligência Artificial e Machine Learning**, unindo dados, automação e IA aplicada
