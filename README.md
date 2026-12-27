@@ -75,6 +75,12 @@ Aplicativo de gestão hoteleira em **C# e .NET MAUI**, construído ao longo de v
 Sistema próprio de **IA aplicada**: recebe o link de uma live ou vídeo longo, transcreve o áudio, detecta os momentos de maior impacto e gera cortes verticais prontos para publicar, com legendas karaokê e conferência de qualidade. Construído com **Python, transcrição automática e edição programática de vídeo**.
 🎬 [Vídeo de demonstração com material real](https://valdandaconceicao-boop.github.io/clipador.html)
 
+### Extrator SIGA — PDF/TXT para Excel
+
+Sistema que transforma relatório em PDF/TXT em planilha Excel/CSV, **100% no navegador**: o arquivo não sai do computador. Prévia dos registros, auditoria linha a linha e exportação validada.
+
+  🔗 [Ver repositório](https://github.com/valdandaconceicao-boop/extrator-siga-pdf-excel) · 🌐 [Automação de planilhas no site](https://valdandaconceicao-boop.github.io/automacao-planilhas.html) 
+
 ### Outros projetos do curso
 
 | Projeto | O que demonstra | Tecnologias |
@@ -120,7 +126,7 @@ Desenvolvimento web e mobile avançado, web services e integração com APIs, ba
 
 ## Contato
 
-Aberto a oportunidades em **Desenvolvimento de Sistemas, Suporte Técnico, Telecomunicações, Eletrônica, Automação e Field Service**.
+Contato profissional pelo [LinkedIn](https://www.linkedin.com/in/valdan-conceicao-franca/) ou pelo [site pessoal](https://valdandaconceicao-boop.github.io/).
 
 - 💼 LinkedIn: [Valdan da Conceição de França](https://www.linkedin.com/in/valdan-conceicao-franca/)
 - 🌐 Site pessoal: [valdandaconceicao-boop.github.io](https://valdandaconceicao-boop.github.io/)
