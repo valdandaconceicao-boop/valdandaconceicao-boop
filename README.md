@@ -75,6 +75,10 @@ Aplicativo de gestão hoteleira em **C# e .NET MAUI**, construído ao longo de v
 Sistema próprio de **IA aplicada**: recebe o link de uma live ou vídeo longo, transcreve o áudio, detecta os momentos de maior impacto e gera cortes verticais prontos para publicar, com legendas karaokê e conferência de qualidade. Construído com **Python, transcrição automática e edição programática de vídeo**.
 🎬 [Vídeo de demonstração com material real](https://valdandaconceicao-boop.github.io/clipador.html)
 
+### Site pessoal — portfólio e serviços
+Meu site, feito à mão em HTML, CSS e JavaScript (sem framework): serviços de sites, cardápio online, automações, aplicativos Android e cortes de vídeo, em português, inglês e espanhol. Tem 18 vídeos reais dos meus aplicativos rodando na página, cada um com prévia e play com som, fundo claro uniforme, navegação com desfoque e blocos próximos, sem vazio exagerado entre as seções — conferido no computador e no celular.
+🌐 [Ver o site](https://valdandaconceicao-boop.github.io/) · [Serviços](https://valdandaconceicao-boop.github.io/servicos.html)
+
 ### Extrator SIGA — PDF/TXT para Excel
 
 Sistema que transforma relatório em PDF/TXT em planilha Excel/CSV, **100% no navegador**: o arquivo não sai do computador. Prévia dos registros, auditoria linha a linha e exportação validada.
