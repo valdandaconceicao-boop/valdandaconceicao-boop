@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0F2027,50:203A43,100:2C5364&height=220&section=header&text=Valdan%20Conceição%20França&fontSize=42&fontColor=ffffff&fontAlignY=38&desc=Desenvolvimento%20de%20Sistemas%20·%20Eletroeletrônica%20·%20Administração%20·%20Marketing&descSize=16&descAlignY=58&animation=fadeIn" width="100%"/>
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0F2027,50:203A43,100:2C5364&height=220&section=header&text=Valdan%20Conceição%20França&fontSize=42&fontColor=ffffff&fontAlignY=38&desc=Desenvolvimento%20de%20Sistemas%20·%20Eletroeletrônica%20·%20Automação%20aplicada&descSize=16&descAlignY=58&animation=fadeIn" width="100%"/>
 
 [![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&size=20&pause=900&color=2C9CDB&center=true&vCenter=true&width=720&lines=Hardware+%2B+Software%3A+do+circuito+ao+código;Diagnóstico+técnico%2C+radiocomunicação+e+sistemas;Entender%2C+testar%2C+resolver+e+documentar)](https://git.io/typing-svg)
 
@@ -15,11 +15,11 @@
 
 ---
 
-## Sobre mim
+## Perfil profissional
 
-Profissional de tecnologia com base sólida em **eletrônica, telecomunicações e radiocomunicação**, formação em **Desenvolvimento de Sistemas, Administração e Marketing**. Atuo com diagnóstico, manutenção e suporte técnico em equipamentos de comunicação, combinando experiência prática de bancada e campo com desenvolvimento de software.
+Profissional de tecnologia com base sólida em **eletrônica, telecomunicações e radiocomunicação**, formação em **Desenvolvimento de Sistemas, Administração e Marketing**. A atuação reúne diagnóstico, manutenção e suporte técnico em equipamentos de comunicação, com experiência prática de bancada e campo combinada ao desenvolvimento de software.
 
-Meu diferencial é enxergar o problema inteiro: do circuito e do sinal de RF até a aplicação, o banco de dados e a automação do processo. Trabalho com método, teste de hipóteses, documentação clara e foco em solução funcional.
+O diferencial está na visão completa do problema: do circuito e do sinal de RF até a aplicação, o banco de dados e a automação do processo. Método de trabalho: teste de hipóteses, documentação clara e foco em solução funcional.
 
 ## Formação
 
@@ -58,34 +58,34 @@ Meu diferencial é enxergar o problema inteiro: do circuito e do sinal de RF at�
 
 ## Projetos em destaque
 
-### 🏆 C-Lembre — meu projeto mais audacioso
-Aplicativo Android de **lembretes de saúde** (remédios, vitaminas, água e hábitos), projeto pessoal criado por mim sozinho e **100% offline**: nada vai para servidor, fica tudo no telefone da pessoa. Alarmes precisos, backup criptografado com a senha do usuário e limpeza de registros após 90 dias com aviso prévio. Em breve na Google Play. É o meu projeto autoral mais ambicioso: pensado como produto real, com experiência simples para quem mais precisa, incluindo idosos. Construído com **Kotlin, Jetpack Compose, Room e AlarmManager**, com suíte de testes automatizados validando o comportamento dos lembretes.
+### C-Lembre — aplicativo de lembretes de saúde
+Aplicativo Android de **lembretes de saúde** (remédios, vitaminas, água e hábitos), aplicação **100% off-line**: nenhum dado é enviado a servidor; os registros permanecem no aparelho. Alarmes precisos, backup criptografado com a senha do usuário e limpeza de registros após 90 dias com aviso prévio. Produto em preparação para publicação, com experiência simples para quem mais precisa, incluindo idosos. Desenvolvido com **Kotlin, Jetpack Compose, Room e AlarmManager**, com suíte de testes automatizados validando o comportamento dos lembretes.
 🎬 [Vídeo de demonstração do aplicativo](https://valdandaconceicao-boop.github.io/clembre.html)
 
 ### EducaPlay — Trabalho de Conclusão de Curso (TCC)
-Projeto final do curso, desenvolvido em equipe: plataforma educacional de matemática para crianças de 5 a 12 anos, com conta da família, PIN de acesso da criança, fases gamificadas e painel de progresso para o responsável. Exercitou o ciclo completo de um sistema: levantamento, modelagem, desenvolvimento e entrega. A proposta do TCC recebeu a nota máxima do curso.
+Projeto final do curso, desenvolvido em equipe: plataforma educacional de matemática para crianças de 5 a 12 anos, com conta da família, PIN de acesso da criança, fases gamificadas e painel de progresso para o responsável. Exercitou o ciclo completo de um sistema: levantamento, modelagem, desenvolvimento e entrega.
 🎬 [Vídeos de demonstração da aplicação](https://valdandaconceicao-boop.github.io/educaplay.html)
 
 ### AppHotel
-Aplicativo de gestão hoteleira em **C# e .NET MAUI**, construído ao longo de várias agendas do curso: cadastro de hóspedes, telas de navegação, organização de dados e fluxo de reservas. Foi o projeto que me fez sair do exercício isolado e pensar como produto.
+Aplicativo de gestão hoteleira em **C# e .NET MAUI**, desenvolvido em etapas: cadastro de hóspedes, telas de navegação, organização de dados e fluxo de reservas.
 🎬 [Vídeo de demonstração do aplicativo](https://valdandaconceicao-boop.github.io/apphotel.html)
 [Ver repositório](https://github.com/valdandaconceicao-boop/Agenda14_AppHotel)
 
 ### Clipador ao Vivo
-Sistema próprio de **IA aplicada**: recebe o link de uma live ou vídeo longo, transcreve o áudio, detecta os momentos de maior impacto e gera cortes verticais prontos para publicar, com legendas karaokê e conferência de qualidade. Construído com **Python, transcrição automática e edição programática de vídeo**.
-🎬 [Vídeo de demonstração com material real](https://valdandaconceicao-boop.github.io/clipador.html)
+Aplicação de **IA aplicada**: recebe o link de uma transmissão ou vídeo longo, transcreve o áudio, detecta os momentos de maior impacto e gera cortes verticais prontos para publicar, com legendas karaokê e conferência de qualidade. Desenvolvida com **Python, transcrição automática e edição programática de vídeo**.
+🎬 [Vídeo de demonstração da aplicação](https://valdandaconceicao-boop.github.io/clipador.html)
 
 ### Site pessoal — portfólio e serviços
-Meu site, feito à mão em HTML, CSS e JavaScript (sem framework): serviços de sites, cardápio online, automações, aplicativos Android e cortes de vídeo, em português, inglês e espanhol. Tem 18 vídeos reais dos meus aplicativos rodando na página, cada um com prévia e play com som, fundo claro uniforme, navegação com desfoque e blocos próximos, sem vazio exagerado entre as seções — conferido no computador e no celular.
+Portfólio e vitrine de serviços em HTML, CSS e JavaScript: sites, cardápio on-line, automações, aplicativos Android e cortes de vídeo, em português, inglês e espanhol. A página reúne 18 demonstrações das aplicações em funcionamento, com reprodução manual e som. Orçamento gratuito e fechado antes do início; atendimento presencial na Zona Sul de São Paulo e on-line no Brasil, em Portugal e na Espanha.
 🌐 [Ver o site](https://valdandaconceicao-boop.github.io/) · [Serviços](https://valdandaconceicao-boop.github.io/servicos.html)
 
 ### Extrator SIGA — PDF/TXT para Excel
 
-Sistema que transforma relatório em PDF/TXT em planilha Excel/CSV, **100% no navegador**: o arquivo não sai do computador. Prévia dos registros, auditoria linha a linha e exportação validada.
+Aplicação que extrai informações de relatórios em PDF/TXT e preenche tabela organizada para exportação em Excel/CSV, **100% no navegador**: o arquivo não sai do computador. Prévia dos registros, conferência de duplicidades e divergências e exportação validada. Referência pública somente com documentação e dados fictícios.
 
   🔗 [Ver repositório](https://github.com/valdandaconceicao-boop/extrator-siga-pdf-excel) · 🌐 [Automação de planilhas no site](https://valdandaconceicao-boop.github.io/automacao-planilhas.html) 
 
-### Outros projetos do curso
+### Outras aplicações
 
 | Projeto | O que demonstra | Tecnologias |
 |---|---|---|
@@ -94,9 +94,9 @@ Sistema que transforma relatório em PDF/TXT em planilha Excel/CSV, **100% no na
 | [Calculadora de Desconto](https://github.com/valdandaconceicao-boop/CalculadoraDesconto.java) | Lógica, entrada de dados e formatação monetária pt-BR | Java |
 | [Estudo de interface web para restaurante](https://github.com/valdandaconceicao-boop/Valdan-Conceicao) | Interface responsiva, componentes e organização de dados | React · TypeScript · Vite |
 
-> Fora do curso, desenvolvo projetos próprios de automação e produtividade, como ferramentas de extração e validação de dados, com o mesmo padrão: resolver um problema real, testar e documentar.
+> Aplicações de automação e produtividade seguem o mesmo padrão: problema definido, solução testada e entrega documentada.
 
-## O que aprendi no curso
+## Base técnica por módulo
 
 **Módulo 01 — Fundamentos**
 Lógica de programação com Python, HTML, CSS e JavaScript, modelagem de sistemas com UML, análise de sistemas e comunicação técnica.
@@ -107,12 +107,12 @@ C# e .NET MAUI para aplicativos multiplataforma, banco de dados com SQL, desenvo
 **Módulo 03 — Sistemas completos**
 Desenvolvimento web e mobile avançado, web services e integração com APIs, banco de dados aplicado, ética profissional e TI verde, e o TCC EducaPlay em equipe.
 
-## O que eu entrego
+## Entregas e serviços
 
 - Diagnóstico técnico estruturado, com evidência e registro
 - Sistemas organizados, documentados e fáceis de manter
 - Ponte entre a área técnica de campo e o desenvolvimento de software
-- Aprendizado rápido de novas tecnologias e processos
+- Sites, cardápio on-line, automações, aplicativos Android e cortes de vídeo para pequenos negócios e criadores, com escopo e orçamento definidos antes do início
 
 
 ## GitHub em números
