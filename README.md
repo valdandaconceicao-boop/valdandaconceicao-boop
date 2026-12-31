@@ -76,7 +76,7 @@ Aplicação de **IA aplicada**: recebe o link de uma transmissão ou vídeo long
 🎬 [Vídeo de demonstração da aplicação](https://valdandaconceicao-boop.github.io/clipador.html)
 
 ### Site pessoal — portfólio e serviços
-Portfólio e vitrine de serviços em HTML, CSS e JavaScript: sites, cardápio on-line, automações, aplicativos Android e cortes de vídeo, em português, inglês e espanhol. A página reúne 18 demonstrações das aplicações em funcionamento, com reprodução manual e som. Orçamento gratuito e fechado antes do início; atendimento presencial na Zona Sul de São Paulo e on-line no Brasil, em Portugal e na Espanha.
+Portfólio e vitrine de serviços em HTML, CSS e JavaScript para pequenos negócios: criação de sites, cardápios digitais, automação de planilhas, aplicativos Android e cortes de vídeo. A apresentação dá destaque a demonstrações de projetos, com recortes dos vídeos de demonstração, 8 projetos e 18 vídeos, navegação adaptada ao celular e páginas de serviços em português, inglês e espanhol. Orçamento gratuito, com escopo, valor e prazo definidos antes do início. Atendimento presencial na Zona Sul de São Paulo e on-line no Brasil, em Portugal e na Espanha.
 🌐 [Ver o site](https://valdandaconceicao-boop.github.io/) · [Serviços](https://valdandaconceicao-boop.github.io/servicos.html)
 
 ### Extrator SIGA — PDF/TXT para Excel
