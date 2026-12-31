@@ -6,6 +6,7 @@
 
 **Hardware + software:** diagnóstico técnico, radiocomunicação e desenvolvimento de sistemas que resolvem problemas reais.
 
+[![Portfólio e orçamento](https://img.shields.io/badge/Portf%C3%B3lio-Ver%20servi%C3%A7os%20e%20or%C3%A7amento-19454B?style=for-the-badge&logo=googlechrome&logoColor=white)](https://valdandaconceicao-boop.github.io/)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Conectar-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/valdan-conceicao-franca/)
 [![Email](https://img.shields.io/badge/Email-Contato-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:valdandaconceicao@gmail.com)
 [![Localização](https://img.shields.io/badge/São_Paulo-SP-333?style=for-the-badge&logo=googlemaps&logoColor=white)](#)
@@ -66,6 +67,13 @@ Aplicativo Android de **lembretes de saúde** (remédios, vitaminas, água e há
 Projeto final do curso, desenvolvido em equipe: plataforma educacional de matemática para crianças de 5 a 12 anos, com conta da família, PIN de acesso da criança, fases gamificadas e painel de progresso para o responsável. Exercitou o ciclo completo de um sistema: levantamento, modelagem, desenvolvimento e entrega.
 🎬 [Vídeos de demonstração da aplicação](https://valdandaconceicao-boop.github.io/educaplay.html)
 
+### Extrator SIGA — PDF/TXT para Excel
+
+Aplicação que extrai informações de relatórios em PDF/TXT e preenche tabela organizada para exportação em Excel/CSV, **100% no navegador**: o arquivo não sai do computador. Prévia dos registros, conferência de duplicidades e divergências e exportação validada. Referência pública somente com documentação e dados fictícios.
+
+  🔗 [Ver repositório](https://github.com/valdandaconceicao-boop/extrator-siga-pdf-excel) · 🌐 [Automação de planilhas no site](https://valdandaconceicao-boop.github.io/automacao-planilhas.html) 
+
+
 ### AppHotel
 Aplicativo de gestão hoteleira em **C# e .NET MAUI**, desenvolvido em etapas: cadastro de hóspedes, telas de navegação, organização de dados e fluxo de reservas.
 🎬 [Vídeo de demonstração do aplicativo](https://valdandaconceicao-boop.github.io/apphotel.html)
@@ -76,14 +84,8 @@ Aplicação de **IA aplicada**: recebe o link de uma transmissão ou vídeo long
 🎬 [Vídeo de demonstração da aplicação](https://valdandaconceicao-boop.github.io/clipador.html)
 
 ### Site pessoal — portfólio e serviços
-Portfólio e vitrine de serviços em HTML, CSS e JavaScript para pequenos negócios: criação de sites, cardápios digitais, automação de planilhas, aplicativos Android e cortes de vídeo. A apresentação dá destaque a demonstrações de projetos, com recortes dos vídeos de demonstração, 8 projetos e 18 vídeos, navegação adaptada ao celular e páginas de serviços em português, inglês e espanhol. Orçamento gratuito, com escopo, valor e prazo definidos antes do início. Atendimento presencial na Zona Sul de São Paulo e on-line no Brasil, em Portugal e na Espanha.
+Portfólio e vitrine de serviços em HTML, CSS e JavaScript para pequenos negócios: criação de sites profissionais, cardápios digitais com WhatsApp, automação de planilhas Excel, desenvolvimento de aplicativos Android e edição de vídeo. C-Lembre, EducaPlay e Extrator SIGA em destaque, com recortes de demonstrações reais; 8 projetos e 18 vídeos, navegação adaptada ao computador, tablet e celular e páginas de serviços em português, inglês e espanhol. Orçamento gratuito, com escopo, valor e prazo definidos antes do início. Atendimento presencial na Zona Sul de São Paulo e on-line no Brasil, em Portugal e na Espanha.
 🌐 [Ver o site](https://valdandaconceicao-boop.github.io/) · [Serviços](https://valdandaconceicao-boop.github.io/servicos.html)
-
-### Extrator SIGA — PDF/TXT para Excel
-
-Aplicação que extrai informações de relatórios em PDF/TXT e preenche tabela organizada para exportação em Excel/CSV, **100% no navegador**: o arquivo não sai do computador. Prévia dos registros, conferência de duplicidades e divergências e exportação validada. Referência pública somente com documentação e dados fictícios.
-
-  🔗 [Ver repositório](https://github.com/valdandaconceicao-boop/extrator-siga-pdf-excel) · 🌐 [Automação de planilhas no site](https://valdandaconceicao-boop.github.io/automacao-planilhas.html) 
 
 ### Outras aplicações
 
